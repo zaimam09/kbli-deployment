@@ -1,0 +1,23 @@
+# Yii2 specific
+yii2app/runtime/*
+yii2app/web/assets/*
+yii2app/vendor/
+yii2app/composer.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
